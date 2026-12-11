@@ -7,7 +7,7 @@ wait=300
 while :
 do
   code=0
-  pnpm start || code=$?
+  node dist/main.js || code=$?
 
   if [ "$code" -eq 10 ]; then
     echo "Token refresh failed permanently. Waiting $wait seconds..."
