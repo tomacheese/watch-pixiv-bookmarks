@@ -15,6 +15,7 @@
     "type": "git"
   },
   "scripts": {
+    "build": "tsc -p tsconfig.build.json",
     "dev": "tsx watch ./src/main.ts",
     "fix": "run-s fix:prettier fix:eslint",
     "fix:eslint": "eslint . -c eslint.config.mjs --fix",
@@ -24,13 +25,15 @@
     "lint:prettier": "prettier --check src",
     "lint:tsc": "tsc",
     "preinstall": "npx only-allow pnpm",
-    "start": "tsx ./src/main.ts",
+    "start": "node dist/main.js",
     "test": "jest --runInBand --passWithNoTests --detectOpenHandles --forceExit"
+  },
+  "dependencies": {
+    "@book000/node-utils": "1.27.11",
+    "@book000/pixivts": "0.64.0"
   },
   "devDependencies": {
     "@book000/eslint-config": "1.18.14",
-    "@book000/node-utils": "1.27.11",
-    "@book000/pixivts": "0.64.0",
     "@types/jest": "30.0.0",
     "@types/node": "26.6.11",
     "eslint": "10.16.0",
