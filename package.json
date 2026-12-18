@@ -33,7 +33,7 @@
     "@book000/pixivts": "0.64.0"
   },
   "devDependencies": {
-    "@book000/eslint-config": "1.18.17",
+    "@book000/eslint-config": "1.18.18",
     "@types/jest": "30.0.0",
     "@types/node": "26.6.12",
     "eslint": "10.17.0",
